@@ -1,0 +1,5 @@
+{
+  "name": "E-commerce Prompt Generator for VibeCoding",
+  "description": "An interactive tool to generate a detailed and optimized prompt for requesting an e-commerce website from VibeCoding. It gathers requirements for features, payment gateways, and visual style to create a comprehensive brief in both Korean and English.",
+  "requestFramePermissions": []
+}
