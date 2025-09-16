@@ -19,6 +19,11 @@ export default defineConfig(({ mode }) => {
         'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
         'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY)
       },
+      preview: {
+        host: '0.0.0.0',
+        port: 5000,
+        allowedHosts: ['e-commerce-prompt-generator-01-webile.replit.app']
+      },
       resolve: {
         alias: {
           '@': fileURLToPath(new URL('.', import.meta.url)),
