@@ -65,7 +65,6 @@ ${styleGuideSection}
   - Primary: ${formData.styleGuide.colors.primary}
   - Secondary: ${formData.styleGuide.colors.secondary}
   - Background: ${formData.styleGuide.colors.background}
-  // FIX: Corrected typo from styleGudide to styleGuide
   - Text: ${formData.styleGuide.colors.text}
   - Accent: ${formData.styleGuide.colors.accent}
 - **Typography:**
